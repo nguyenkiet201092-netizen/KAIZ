@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicDistro - Music Distribution Platform</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    
+    .container {
+      background: white;
+      border-radius: 20px;
+      padding: 60px 40px;
+      max-width: 800px;
+      width: 100%;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+    
+    h1 {
+      font-size: 3rem;
+      color: #667eea;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    
+    .subtitle {
+      font-size: 1.2rem;
+      color: #666;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 40px 0;
+    }
+    
+    .feature {
+      text-align: center;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 10px;
+    }
+    
+    .feature-icon {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    
+    .feature-title {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 5px;
+    }
+    
+    .feature-desc {
+      font-size: 0.9rem;
+      color: #666;
+    }
+    
+    .instructions {
+      background: #f8f9fa;
+      border-radius: 10px;
+      padding: 30px;
+      margin: 30px 0;
+    }
+    
+    .instructions h2 {
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+    }
+    
+    .instructions ol {
+      margin-left: 20px;
+      color: #666;
+      line-height: 1.8;
+    }
+    
+    .instructions li {
+      margin-bottom: 10px;
+    }
+    
+    .instructions code {
+      background: #e9ecef;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      color: #d63384;
+    }
+    
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin: 30px 0;
+    }
+    
+    .tech-badge {
+      background: #667eea;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    
+    .note {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 15px;
+      border-radius: 5px;
+      margin: 20px 0;
+      color: #856404;
+    }
+    
+    .note strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+    
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #e9ecef;
+      color: #666;
+    }
+    
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      
+      .container {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎵 MusicDistro</h1>
+    <p class="subtitle">Professional Music Distribution Platform</p>
+    
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">⬆️</div>
+        <div class="feature-title">Upload Music</div>
+        <div class="feature-desc">Multi-step upload workflow</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌍</div>
+        <div class="feature-title">150+ Platforms</div>
+        <div class="feature-desc">Global distribution</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <div class="feature-title">Analytics</div>
+        <div class="feature-desc">Real-time insights</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">💰</div>
+        <div class="feature-title">100% Royalties</div>
+        <div class="feature-desc">Keep all earnings</div>
+      </div>
+    </div>
+    
+    <div class="instructions">
+      <h2>🚀 Getting Started</h2>
+      <ol>
+        <li>Navigate to the project directory:
+          <br><code>cd music-distro</code>
+        </li>
+        <li>Install dependencies (if not already installed):
+          <br><code>npm install</code>
+        </li>
+        <li>Start the development server:
+          <br><code>npm run dev</code>
+        </li>
+        <li>Open your browser and visit:
+          <br><code>http://localhost:3000</code>
+        </li>
+      </ol>
+    </div>
+    
+    <div class="note">
+      <strong>⚠️ Important Note:</strong>
+      This is a demo application. The server is not running by default. Please follow the instructions above to start the development server.
+    </div>
+    
+    <h2 style="text-align: center; margin: 30px 0 20px; color: #333;">Tech Stack</h2>
+    <div class="tech-stack">
+      <span class="tech-badge">Next.js 16</span>
+      <span class="tech-badge">TypeScript</span>
+      <span class="tech-badge">Tailwind CSS</span>
+      <span class="tech-badge">React Hooks</span>
+      <span class="tech-badge">Local Storage</span>
+    </div>
+    
+    <div class="instructions">
+      <h2>✨ Key Features</h2>
+      <ul style="list-style: none; padding: 0;">
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">🏠 Landing Page</strong>
+          <br>Hero section, features, pricing plans, and platform showcase
+        </li>
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">🔐 Authentication</strong>
+          <br>Login and signup pages with form validation
+        </li>
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">📊 Dashboard</strong>
+          <br>Overview with stats, quick actions, and recent releases
+        </li>
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">⬆️ Upload Workflow</strong>
+          <br>3-step process: Track info → File upload → Platform selection
+        </li>
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">🎵 Releases Management</strong>
+          <br>View, filter, and manage all your music releases
+        </li>
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">📈 Analytics</strong>
+          <br>Streams, earnings, platform breakdown, and geographic data
+        </li>
+        <li style="margin-bottom: 15px;">
+          <strong style="color: #667eea;">⚙️ Settings</strong>
+          <br>Profile, subscription, payment, security, and notifications
+        </li>
+      </ul>
+    </div>
+    
+    <div class="footer">
+      <p>Built with Next.js, TypeScript, and Tailwind CSS</p>
+      <p style="margin-top: 10px;">© 2025 MusicDistro - Demo Project</p>
+    </div>
+  </div>
+</body>
+</html>
